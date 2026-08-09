@@ -1,0 +1,6 @@
+import type { PropsWithChildren } from "react";
+import type { NavbarLogoProps } from "./navbar.types";
+
+export const Logo = ({icon, alt, children, ...props}: PropsWithChildren<NavbarLogoProps>) => {
+  return <img src={icon} alt={alt} {...props}/>
+}
