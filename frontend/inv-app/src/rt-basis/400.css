@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'RT Basis';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: local('RT Basis Regular'), url('./RT_Basis-Regular.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'RT Basis';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: local('RT Basis Italic'), url('./RT_Basis-Italic.woff') format('woff');
+}

@@ -10,9 +10,7 @@ export const NewInvoiceButton = () => {
   return (
     <div>
       <button>
-        <svg>
-          <path />
-        </svg>
+        text
       </button>
     </div>
   )

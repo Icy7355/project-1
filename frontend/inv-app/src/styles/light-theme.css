@@ -1,0 +1,32 @@
+html {
+  --color-secondary: theme('colors.RIOPalette.black.90.color');
+  --color-onSecondary: theme('colors.RIOPalette.black.10.color');
+  --color-black: theme('colors.RIOPalette.black.100.color');
+  --color-white: theme('colors.RIOPalette.black.0.color');
+  --color-surface: theme('colors.RIOPalette.red.5.10.color');
+  --color-onSurface: theme('colors.RIOPalette.black.100.color');
+  --color-surfaceContainer: theme('colors.RIOPalette.neutral.1.10.color');
+  --color-disabledContainer: theme('colors.RIOPalette.neutral.1.20.color');
+  --color-onDisabledContainer: theme('colors.RIOPalette.black.60.color');
+  --color-veil: rgba(0, 0, 0, 0.5);
+  --color-text-regular: theme('colors.RIOPalette.black.70.color');
+  --color-text-bold: theme('colors.RIOPalette.black.80.color');
+  --color-text-subtle: theme('colors.RIOPalette.black.60.color');
+  --color-text-disabled: theme('colors.RIOPalette.black.60.color');
+  --color-text-contrast: theme('colors.RIOPalette.black.0.color');
+  --color-border-strong: theme('colors.RIOPalette.black.60.color');
+  --color-border-normal: theme('colors.RIOPalette.neutral.1.70.color');
+  --color-notification-error: theme('colors.RIOPalette.red.2.100.color');
+  --color-onError: theme('colors.RIOPalette.black.0.color');
+  --color-errorContainer: theme('colors.RIOPalette.red.2.10.color');
+  --color-notification-success: theme('colors.RIOPalette.green.2.100.color');
+  --color-notification-onSuccess: theme('colors.RIOPalette.black.0.color');
+  --color-notification-successContainer: theme('colors.RIOPalette.green.2.10.color');
+  --color-notification-warning: #bf4d00;
+  --color-notification-onWarning: theme('colors.RIOPalette.black.0.color');
+  --color-notification-warningContainer: #fff8e1;
+  --color-notification-info: theme('colors.RIOPalette.blue.2.100.color');
+  --color-notification-onInfo: theme('colors.RIOPalette.black.0.color');
+  --color-notification-infoContainer: theme('colors.RIOPalette.blue.3.10.color');
+  --color-notification-onNotificationContainer: theme('colors.RIOPalette.black.70.color');
+}
